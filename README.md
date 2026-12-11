@@ -63,21 +63,6 @@ I enjoy building modern web applications, exploring software architecture, and l
 
 ---
 
-<!-- ==================== FEATURED PROJECTS ==================== -->
-
-## Featured Projects
-
-### Sentinel
-
-Defensive Security Monitoring & Threat Detection Platform.
-
-A project focused on monitoring security events, detecting suspicious activities, and managing alerts.
-
-### KOSMIK
-
-Web application development project focused on building a modern digital experience.
-
----
 
 <!-- ==================== GITHUB STATISTICS ==================== -->
 
