@@ -58,7 +58,7 @@ I enjoy building modern web applications, exploring software architecture, and l
 **Development Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" alt="Development tools"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Development tools"/>
 </p>
 
 ---
