@@ -52,7 +52,7 @@ I enjoy building modern web applications, exploring software architecture, and l
 **Backend Development & Programming**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,rust,python,flask,java,ruby,rubyonrails,mysql&theme=dark" alt="Backend skills"/>
+  <img src="https://skillicons.dev/icons?i=php,laravel,rust,python,flask,java,ruby,rails,mysql&theme=dark" alt="Backend skills"/>
 </p>
 
 **Development Tools**
