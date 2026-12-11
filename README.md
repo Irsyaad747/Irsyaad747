@@ -46,7 +46,7 @@ I enjoy building modern web applications, exploring software architecture, and l
 **Frontend Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue,nextjs,tailwind&theme=dark" alt="Frontend skills"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue,nextjs,tailwind,bootstrap&theme=dark" alt="Frontend skills"/>
 </p>
 
 **Backend Development & Programming**
