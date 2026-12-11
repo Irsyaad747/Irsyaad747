@@ -3,7 +3,7 @@
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:172554,100:2563EB&height=220&section=header&text=IRSYAAD&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=VIBE%20CODER%20DEVELOPER%20%7C%20CYBERSECURITY&descAlignY=58&descSize=16"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:172554,100:2563EB&height=220&section=header&text=IRSYAAD&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=VIBE%20CODER%20&descAlignY=58&descSize=16"
     width="100%"
     alt="Irsyaad GitHub banner"
   />
