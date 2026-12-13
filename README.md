@@ -47,7 +47,7 @@ For the frontend, I personally use the JavaScript and Typescript programming lan
 **Backend Development & Programming**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,rust,python,flask,java,ruby,rails&theme=dark" alt="Backend skills"/>
+  <img src="https://skillicons.dev/icons?i=php,laravel,rust,python,flask,java,ruby,rails,nodemodule&theme=dark" alt="Backend skills"/>
 </p>
 
 **Database**
