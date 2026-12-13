@@ -28,14 +28,7 @@
 
 ## About Me
 
-Hello! I'm **Irsyaad**, vibe coder with an interest in Cybersecurity.
-
-I enjoy building modern web applications, exploring software architecture, and learning how to create secure and reliable systems.
-
-- Currently developing web applications and security projects.
-- Exploring Full Stack Development and Cybersecurity.
-- Interested in clean code, modern UI, and system security.
-- Always learning something new.
+hello I'm Irsyad, I'm a vibe coder who likes to explore the world of technology using various programming languages.
 
 ---
 
@@ -44,6 +37,8 @@ I enjoy building modern web applications, exploring software architecture, and l
 ## Tech Stack & Tools
 
 **Frontend Development**
+
+For the frontend, I personally use the JavaScript and Typescript programming languages more often, while for the framework, I often use NextJS and React. and these are some of the tech stacks that I use for frontend:
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue,nextjs,tailwind,bootstrap&theme=dark" alt="Frontend skills"/>
