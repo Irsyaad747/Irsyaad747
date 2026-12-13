@@ -51,13 +51,13 @@ hello I'm Irsyad, I'm a vibe coder who likes to explore the world of technology 
 **Database**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,supabase,neon,postgresql&theme=dark" alt="Backend skills"/>
+  <img src="https://skillicons.dev/icons?i=mysql,supabase,postgresql&theme=dark" alt="Backend skills"/>
 </p>
 
 **Development Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Development tools"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,railways&theme=dark" alt="Development tools"/>
 </p>
 
 ---
