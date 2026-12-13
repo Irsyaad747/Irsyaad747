@@ -28,7 +28,7 @@
 
 ## About Me
 
-Hello! I'm **Irsyaad**, an aspiring Full Stack Developer with an interest in Cybersecurity.
+Hello! I'm **Irsyaad**, vibe coder with an interest in Cybersecurity.
 
 I enjoy building modern web applications, exploring software architecture, and learning how to create secure and reliable systems.
 
