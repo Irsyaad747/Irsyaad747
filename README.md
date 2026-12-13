@@ -13,7 +13,7 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Aspiring+Full+Stack+Developer;Cybersecurity+Enthusiast;Building+Modern+Web+Applications;Always+Learning+and+Improving"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Vibe+Coder+Developer;Cybersecurity;Building+Modern+Web+Applications;Always+Learning+and+Improving"
     alt="Typing SVG"
   />
 </p>
