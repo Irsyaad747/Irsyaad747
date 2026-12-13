@@ -28,7 +28,7 @@
 
 ## About Me
 
-hello I'm Irsyad, I'm a vibe coder who likes to explore the world of technology using various programming languages.
+hello I'm Irsyad, I'm a vibe coder who likes to explore the world of technology using various programming languages.For websites I often use the NextJS and React frameworks, while for applications I use Kotlin. For databases I often use PostgreSQL.
 
 ---
 
@@ -37,9 +37,7 @@ hello I'm Irsyad, I'm a vibe coder who likes to explore the world of technology 
 ## Tech Stack & Tools
 
 **Frontend Development**
-
-For the frontend, I personally use the JavaScript and Typescript programming languages more often, while for the framework, I often use NextJS and React. and these are some of the tech stacks that I use for frontend:
-
+ 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue,nextjs,tailwind,bootstrap&theme=dark" alt="Frontend skills"/>
 </p>
@@ -53,7 +51,7 @@ For the frontend, I personally use the JavaScript and Typescript programming lan
 **Database**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,supabase,neon,postgre&theme=dark" alt="Backend skills"/>
+  <img src="https://skillicons.dev/icons?i=mysql,supabase,neon,postgresql&theme=dark" alt="Backend skills"/>
 </p>
 
 **Development Tools**
